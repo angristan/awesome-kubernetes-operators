@@ -1,4 +1,6 @@
-# Awesome Kubernetes Operators [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
+# Awesome Kubernetes Operators
+
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
 A curated list of funny, unusual, and gloriously over-engineered Kubernetes operators.
 
@@ -10,7 +12,7 @@ Most operator lists answer _“How do I run a database?”_ This one asks _“Ca
 - [Games and Virtual Worlds](#games-and-virtual-worlds)
 - [Peak Overengineering](#peak-overengineering)
 - [Chaos, but Make It Fun](#chaos-but-make-it-fun)
-- [Collections](#collections)
+- [Related Lists](#related-lists)
 - [Contributing](#contributing)
 
 ## Food, Cats, and the Outside World
@@ -57,12 +59,14 @@ These projects are Kubernetes-aware games rather than strict operators, but they
 - [KubeInvaders](https://github.com/lucky-sideburn/kubeinvaders) — Turns Pods and nodes into Space Invaders targets for gamified chaos engineering.
 - [PodSweeper](https://github.com/zwindler/PodSweeper) — Builds a Minesweeper board from live Pods; deleting one reveals a hint or detonates the board.
 
-## Collections
+---
 
-- [stupid-kube-operators](https://github.com/null-channel/stupid-kube-operators) — A collection of intentionally inadvisable operators involving games, email, GitHub Actions, labels, and two-faced Pods.
+## Related Lists
+
+- [Awesome Operators](https://github.com/operator-framework/awesome-operators) — Broad list of Kubernetes operators and related resources.
+- [OperatorHub.io](https://operatorhub.io/) — Catalog of practical Kubernetes operators.
+- [stupid-kube-operators](https://github.com/null-channel/stupid-kube-operators) — Collection of intentionally inadvisable operators involving games, email, GitHub Actions, labels, and two-faced Pods.
 
 ## Contributing
 
 Delightful discoveries are welcome. Please read the [contribution guidelines](CONTRIBUTING.md) before submitting an addition.
-
-For a broad catalog of practical operators, see [OperatorHub.io](https://operatorhub.io/) or [Awesome Operators](https://github.com/operator-framework/awesome-operators).
